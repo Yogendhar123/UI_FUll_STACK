@@ -22,6 +22,10 @@ import archProCertFile from "../assests/Claude_Certified_Architect_Professional_
 import archProScoreReportFile from "../assests/Claude_Certified_Architect_Professional_Score_Report.pdf";
 import devCertBadge from "../assests/claude-certified-developer-foundations.png";
 import devCertFile from "../assests/Claude_Certified_Developer_Foundations_Certificate.pdf";
+import azureAiCertBadge from "../assests/azure-ai-apps-agents-developer-associate.png";
+import azureAiCertFile from "../assests/Microsoft_Azure_AI_Apps_and_Agents_Developer_Associate_Certificate.pdf";
+import agenticCertBadge from "../assests/agentic-ai-business-solutions-architect-expert.png";
+import agenticCertFile from "../assests/Microsoft_Agentic_AI_Business_Solutions_Architect_Expert_Certificate.pdf";
 const experienceYears = getExperienceYears();
 
 export const tagColorMap = {
@@ -298,6 +302,32 @@ export const certifications = [
       "https://www.credly.com/badges/cfa6c2c6-d7e2-48ff-aeb5-b8d15a535b64",
     certificateFile: archProCertFile,
     scoreReportFile: archProScoreReportFile,
+  },
+  {
+    title: "Microsoft Certified: Azure AI Apps and Agents Developer Associate",
+    shortName: "Azure AI",
+    issuer: "Microsoft",
+    issueDate: "Nov 2026",
+    expiryDate: "Nov 2027",
+    credentialId: "82FAD005106268F7",
+    score: "",
+    badgeImage: azureAiCertBadge,
+    credentialUrl:
+      "https://learn.microsoft.com/api/credentials/share/en-us/YogendharBolisetti-7164/82FAD005106268F7?sharingId=20E0F9020461AC31",
+    certificateFile: azureAiCertFile,
+  },
+  {
+    title: "Microsoft Certified: Agentic AI Business Solutions Architect Expert",
+    shortName: "Agentic AI",
+    issuer: "Microsoft",
+    issueDate: "Nov 2026",
+    expiryDate: "Nov 2027",
+    credentialId: "6FEB309E1738EB77",
+    score: "",
+    badgeImage: agenticCertBadge,
+    credentialUrl:
+      "https://learn.microsoft.com/api/credentials/share/en-us/YogendharBolisetti-7164/6FEB309E1738EB77?sharingId=20E0F9020461AC31",
+    certificateFile: agenticCertFile,
   },
 ];
 
