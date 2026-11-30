@@ -90,6 +90,7 @@ export const experiences = [
     date: "Feb 2022 - Present",
     points: [
       "Building and maintaining enterprise-grade web applications using React.js, Angular, Node.js, and modern JavaScript/TypeScript workflows.",
+      "Currently leading UI development for McCain's APEX Cloud Service Hub, delivering role-based request, approval, FinOps and cloud-spend dashboards with enterprise sign-in and demo mode.",
       "Leading UI development for a major telecom client using Angular, implementing secure authentication workflows with Azure MSAL and role-based access control.",
       "Integrated AWS Guardrails to provide dynamic feature management, enabling administrators to control UI functionalities directly from the dashboard.",
       "Embedded Power BI dashboards and reports to deliver advanced analytics, enabling stakeholders to track KPIs and operational insights in real time.",
@@ -182,6 +183,16 @@ export const enterpriseProjects = [
       { name: "angular", color: "blue" },
       { name: "python", color: "green" },
       { name: "genai", color: "pink" },
+    ],
+    source_code_link: "#",
+  },
+  {
+    name: "McCain Foods – APEX Cloud Service Hub",
+    description: "Leading UI development for APEX, McCain's enterprise cloud service hub where teams request, review, approve and track cloud services in one workflow. Building the Azure AD / MSAL sign-in with a demo mode, role-based experiences (Requester, Cloud Architect, Security Architect, CCOE Architect, DevSecOps, Admin), a home dashboard with request, approval and cloud-spend KPIs, service catalog, request tracker, FinOps dashboard and approvals views, with light/dark theming and a collapsible navigation.",
+    tags: [
+      { name: "react", color: "blue" },
+      { name: "msal", color: "green" },
+      { name: "azure", color: "pink" },
     ],
     source_code_link: "#",
   },
