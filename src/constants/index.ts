@@ -394,7 +394,7 @@ export const profileInfo = {
   name: "Yogendhar Sri Ram",
   role: "Full-Stack Developer | Azure | AI Workflows",
   tagline: "Building scalable React & Angular apps powered by Node, Python, Azure, and modern AI workflows.",
-  bio: `Full-stack developer wit ${experienceYears} of experience building scalable web applications using React, Angular, Node.js, and Python. I specialize in high-performance UIs, secure Azure-based architectures, and modern AI solutions including RAG pipelines, agentic workflows, and document intelligence systems.`,
+  bio: `Full-stack developer with ${experienceYears} of experience building scalable web applications using React, Angular, Node.js, and Python. I specialize in high-performance UIs, secure Azure-based architectures, and modern AI solutions including RAG pipelines, agentic workflows, and document intelligence systems.`,
   linkedin: "https://in.linkedin.com/in/yogendhar",
   github: "https://github.com/Yogendhar123",
   email: "yogendharbolisetti@gmail.com",
