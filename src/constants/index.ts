@@ -22,32 +22,39 @@ import archProCertFile from "../assests/Claude_Certified_Architect_Professional_
 import archProScoreReportFile from "../assests/Claude_Certified_Architect_Professional_Score_Report.pdf";
 import devCertBadge from "../assests/claude-certified-developer-foundations.png";
 import devCertFile from "../assests/Claude_Certified_Developer_Foundations_Certificate.pdf";
+import azureAiCertBadge from "../assests/azure-ai-apps-agents-developer-associate.png";
+import azureAiCertFile from "../assests/Microsoft_Azure_AI_Apps_and_Agents_Developer_Associate_Certificate.pdf";
+import agenticCertBadge from "../assests/agentic-ai-business-solutions-architect-expert.png";
+import agenticCertFile from "../assests/Microsoft_Agentic_AI_Business_Solutions_Architect_Expert_Certificate.pdf";
+import copilotCertImage from "../assests/github-copilot-certificate.webp";
+import copilotBadgeImage from "../assests/github-copilot-badge.svg";
+import copilotCertFile from "../assests/GitHub_Copilot_Certification.pdf";
 const experienceYears = getExperienceYears();
 
 export const tagColorMap = {
   blue: {
-    bg: "bg-blue-100",
-    text: "text-blue-600",
-    darkBg: "dark:bg-blue-900/30",
-    darkText: "dark:text-blue-400",
+    bg: "bg-primary-100",
+    text: "text-primary-600",
+    darkBg: "dark:bg-primary-900/30",
+    darkText: "dark:text-primary-400",
   },
   green: {
-    bg: "bg-green-100",
-    text: "text-green-600",
-    darkBg: "dark:bg-green-900/30",
-    darkText: "dark:text-green-400",
+    bg: "bg-accent-100",
+    text: "text-accent-600",
+    darkBg: "dark:bg-accent-900/30",
+    darkText: "dark:text-accent-400",
   },
   pink: {
-    bg: "bg-pink-100",
-    text: "text-pink-600",
-    darkBg: "dark:bg-pink-900/30",
-    darkText: "dark:text-pink-400",
+    bg: "bg-primary-100",
+    text: "text-primary-600",
+    darkBg: "dark:bg-primary-900/30",
+    darkText: "dark:text-primary-400",
   },
   violet: {
-    bg: "bg-violet-100",
-    text: "text-violet-600",
-    darkBg: "dark:bg-violet-900/30",
-    darkText: "dark:text-violet-400",
+    bg: "bg-accent-100",
+    text: "text-accent-600",
+    darkBg: "dark:bg-accent-900/30",
+    darkText: "dark:text-accent-400",
   },
 };
 
@@ -82,10 +89,11 @@ export const experiences = [
   {
     title: "Full-Stack Developer | Azure",
     company_name: "TCS (Tata Consultancy Services)",
-    iconBg: "#383E56",
+    iconBg: "rgb(var(--color-primary-500))",
     date: "Feb 2022 - Present",
     points: [
       "Building and maintaining enterprise-grade web applications using React.js, Angular, Node.js, and modern JavaScript/TypeScript workflows.",
+      "Currently leading UI development for McCain's APEX Cloud Service Hub, delivering role-based request, approval, FinOps and cloud-spend dashboards with enterprise sign-in and demo mode.",
       "Leading UI development for a major telecom client using Angular, implementing secure authentication workflows with Azure MSAL and role-based access control.",
       "Integrated AWS Guardrails to provide dynamic feature management, enabling administrators to control UI functionalities directly from the dashboard.",
       "Embedded Power BI dashboards and reports to deliver advanced analytics, enabling stakeholders to track KPIs and operational insights in real time.",
@@ -181,6 +189,16 @@ export const enterpriseProjects = [
     ],
     source_code_link: "#",
   },
+  {
+    name: "McCain Foods – APEX Cloud Service Hub",
+    description: "Leading UI development for APEX, McCain's enterprise cloud service hub where teams request, review, approve and track cloud services in one workflow. Building the Azure AD / MSAL sign-in with a demo mode, role-based experiences (Requester, Cloud Architect, Security Architect, CCOE Architect, DevSecOps, Admin), a home dashboard with request, approval and cloud-spend KPIs, service catalog, request tracker, FinOps dashboard and approvals views, with light/dark theming and a collapsible navigation.",
+    tags: [
+      { name: "react", color: "blue" },
+      { name: "msal", color: "green" },
+      { name: "azure", color: "pink" },
+    ],
+    source_code_link: "#",
+  },
 ];
 
 export const personalProjects = [
@@ -230,6 +248,20 @@ export const credlyProfileUrl =
   "https://www.credly.com/users/yogendhar-sri-ram-bolisetti/edit/badges/credly";
 
 export const certifications = [
+  {
+    title: "Microsoft Certified: GitHub Copilot",
+    shortName: "GitHub Copilot",
+    issuer: "Microsoft",
+    issueDate: "Dec 13, 2026",
+    expiryDate: "Dec 14, 2027",
+    credentialId: "F5BF18518083CAA",
+    certificationNumber: "50B3E4-53F8C7",
+    score: "Online verifiable",
+    badgeImage: copilotBadgeImage,
+    certificatePreviewImage: copilotCertImage,
+    credentialUrl: "https://learn.microsoft.com/api/credentials/share/en-us/YogendharBolisetti-7164/F5BF18518083CAA?sharingId=20E0F9020461AC31",
+    certificateFile: copilotCertFile,
+  },
   {
     title: "Google Cloud Certified - Associate Cloud Engineer",
     shortName: "GCP",
@@ -299,6 +331,32 @@ export const certifications = [
     certificateFile: archProCertFile,
     scoreReportFile: archProScoreReportFile,
   },
+  {
+    title: "Microsoft Certified: Azure AI Apps and Agents Developer Associate",
+    shortName: "Azure AI",
+    issuer: "Microsoft",
+    issueDate: "Nov 2026",
+    expiryDate: "Nov 2027",
+    credentialId: "82FAD005106268F7",
+    score: "",
+    badgeImage: azureAiCertBadge,
+    credentialUrl:
+      "https://learn.microsoft.com/api/credentials/share/en-us/YogendharBolisetti-7164/82FAD005106268F7?sharingId=20E0F9020461AC31",
+    certificateFile: azureAiCertFile,
+  },
+  {
+    title: "Microsoft Certified: Agentic AI Business Solutions Architect Expert",
+    shortName: "Agentic AI",
+    issuer: "Microsoft",
+    issueDate: "Nov 2026",
+    expiryDate: "Nov 2027",
+    credentialId: "6FEB309E1738EB77",
+    score: "",
+    badgeImage: agenticCertBadge,
+    credentialUrl:
+      "https://learn.microsoft.com/api/credentials/share/en-us/YogendharBolisetti-7164/6FEB309E1738EB77?sharingId=20E0F9020461AC31",
+    certificateFile: agenticCertFile,
+  },
 ];
 
 export const additionalSkills = [
@@ -353,7 +411,7 @@ export const profileInfo = {
   name: "Yogendhar Sri Ram",
   role: "Full-Stack Developer | Azure | AI Workflows",
   tagline: "Building scalable React & Angular apps powered by Node, Python, Azure, and modern AI workflows.",
-  bio: `Full-stack developer wit ${experienceYears} of experience building scalable web applications using React, Angular, Node.js, and Python. I specialize in high-performance UIs, secure Azure-based architectures, and modern AI solutions including RAG pipelines, agentic workflows, and document intelligence systems.`,
+  bio: `Full-stack developer with ${experienceYears} of experience building scalable web applications using React, Angular, Node.js, and Python. I specialize in high-performance UIs, secure Azure-based architectures, and modern AI solutions including RAG pipelines, agentic workflows, and document intelligence systems.`,
   linkedin: "https://in.linkedin.com/in/yogendhar",
   github: "https://github.com/Yogendhar123",
   email: "yogendharbolisetti@gmail.com",

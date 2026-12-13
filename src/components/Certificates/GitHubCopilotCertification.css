@@ -1,0 +1,240 @@
+.copilot-cert-card {
+  --copilot-accent: #ffc928;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid rgba(242, 244, 241, 0.13);
+  border-radius: 1.5rem;
+  color: #f2f4f1;
+  background: linear-gradient(135deg, #25262b 0%, #1c1d20 58%, #29251b 100%);
+  box-shadow: 0 22px 65px rgba(0, 0, 0, 0.22);
+}
+
+.copilot-cert-card__glow {
+  position: absolute;
+  z-index: -1;
+  top: -11rem;
+  right: -8rem;
+  width: 27rem;
+  height: 27rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 201, 40, 0.2), transparent 68%);
+  filter: blur(12px);
+  animation: copilot-cert-drift 9s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+.copilot-cert-card__topline,
+.copilot-cert-card__issuer,
+.copilot-cert-card__verified,
+.copilot-cert-card__dates > div,
+.copilot-cert-card__button,
+.copilot-cert-card__footer {
+  display: flex;
+  align-items: center;
+}
+
+.copilot-cert-card__topline,
+.copilot-cert-card__footer {
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.copilot-cert-card__issuer {
+  gap: 0.65rem;
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.copilot-cert-card__ms-mark {
+  display: grid;
+  grid-template-columns: repeat(2, 0.55rem);
+  grid-template-rows: repeat(2, 0.55rem);
+  gap: 2px;
+}
+.copilot-cert-card__ms-mark i:nth-child(1) { background: #f25022; }
+.copilot-cert-card__ms-mark i:nth-child(2) { background: #7fba00; }
+.copilot-cert-card__ms-mark i:nth-child(3) { background: #00a4ef; }
+.copilot-cert-card__ms-mark i:nth-child(4) { background: #ffb900; }
+
+.copilot-cert-card__verified {
+  gap: 0.4rem;
+  padding: 0.42rem 0.7rem;
+  border: 1px solid rgba(125, 211, 166, 0.28);
+  border-radius: 999px;
+  color: #a6e5bd;
+  background: rgba(68, 160, 111, 0.1);
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.copilot-cert-card__content {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(280px, 1.12fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  padding: clamp(2rem, 5vw, 3.5rem) 0;
+}
+
+.copilot-cert-card__eyebrow {
+  color: var(--copilot-accent);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.copilot-cert-card__details h3 {
+  margin: 0.55rem 0 0.65rem;
+  color: #fff;
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  font-weight: 750;
+  letter-spacing: -0.055em;
+  line-height: 1.05;
+}
+
+.copilot-cert-card__description {
+  max-width: 27rem;
+  margin: 0;
+  color: rgba(242, 244, 241, 0.68);
+  font-size: 0.93rem;
+  line-height: 1.7;
+}
+
+.copilot-cert-card__dates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin: 1.65rem 0 1.1rem;
+}
+
+.copilot-cert-card__dates > div {
+  align-items: flex-start;
+  gap: 0.55rem;
+  color: var(--copilot-accent);
+}
+.copilot-cert-card__dates span {
+  display: grid;
+  gap: 0.18rem;
+  color: #f2f4f1;
+  font-size: 0.76rem;
+  line-height: 1.4;
+}
+.copilot-cert-card__dates small {
+  color: rgba(242, 244, 241, 0.48);
+  font-size: 0.66rem;
+}
+
+.copilot-cert-card__credential {
+  margin: 0 0 1.25rem;
+  color: rgba(242, 244, 241, 0.48);
+  font-size: 0.7rem;
+}
+.copilot-cert-card__credential span {
+  margin-left: 0.35rem;
+  color: rgba(242, 244, 241, 0.82);
+  font-variant-numeric: tabular-nums;
+}
+
+.copilot-cert-card__button {
+  width: fit-content;
+  gap: 0.55rem;
+  padding: 0.78rem 1.05rem;
+  border: 1px solid var(--copilot-accent);
+  border-radius: 0.75rem;
+  color: #1c1d20;
+  background: var(--copilot-accent);
+  font-size: 0.82rem;
+  font-weight: 750;
+  text-decoration: none;
+  transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+.copilot-cert-card__button:hover {
+  transform: translateY(-2px);
+  background: #ffda69;
+  box-shadow: 0 9px 28px rgba(255, 201, 40, 0.2);
+}
+
+.copilot-cert-card__image-wrap {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 1px solid rgba(242, 244, 241, 0.18);
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.3);
+  text-decoration: none;
+}
+.copilot-cert-card__image-wrap::after {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: inherit;
+  content: '';
+  pointer-events: none;
+}
+.copilot-cert-card__image-wrap img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 500ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.copilot-cert-card__image-wrap:hover img { transform: scale(1.035); }
+.copilot-cert-card__image-hint {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.48rem 0.65rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  color: #fff;
+  background: rgba(28, 29, 32, 0.84);
+  font-size: 0.68rem;
+  opacity: 0;
+  transform: translateY(5px);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+.copilot-cert-card__image-wrap:hover .copilot-cert-card__image-hint,
+.copilot-cert-card__image-wrap:focus-visible .copilot-cert-card__image-hint {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.copilot-cert-card__footer {
+  padding-top: 1rem;
+  border-top: 1px solid rgba(242, 244, 241, 0.12);
+  color: rgba(242, 244, 241, 0.42);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+}
+
+@keyframes copilot-cert-drift {
+  from { transform: translate3d(0, 0, 0) scale(0.95); }
+  to { transform: translate3d(-2rem, 1.5rem, 0) scale(1.08); }
+}
+
+@media (max-width: 760px) {
+  .copilot-cert-card__content { grid-template-columns: 1fr; }
+  .copilot-cert-card__image-wrap { order: -1; }
+}
+@media (max-width: 460px) {
+  .copilot-cert-card__topline { align-items: flex-start; flex-direction: column; }
+  .copilot-cert-card__dates { grid-template-columns: 1fr; }
+  .copilot-cert-card__footer { align-items: flex-start; flex-direction: column; gap: 0.4rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .copilot-cert-card__glow { animation: none; }
+  .copilot-cert-card *, .copilot-cert-card *::before, .copilot-cert-card *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
