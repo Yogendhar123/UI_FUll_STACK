@@ -26,6 +26,9 @@ import azureAiCertBadge from "../assests/azure-ai-apps-agents-developer-associat
 import azureAiCertFile from "../assests/Microsoft_Azure_AI_Apps_and_Agents_Developer_Associate_Certificate.pdf";
 import agenticCertBadge from "../assests/agentic-ai-business-solutions-architect-expert.png";
 import agenticCertFile from "../assests/Microsoft_Agentic_AI_Business_Solutions_Architect_Expert_Certificate.pdf";
+import copilotCertImage from "../assests/github-copilot-certificate.webp";
+import copilotBadgeImage from "../assests/github-copilot-badge.svg";
+import copilotCertFile from "../assests/GitHub_Copilot_Certification.pdf";
 const experienceYears = getExperienceYears();
 
 export const tagColorMap = {
@@ -245,6 +248,20 @@ export const credlyProfileUrl =
   "https://www.credly.com/users/yogendhar-sri-ram-bolisetti/edit/badges/credly";
 
 export const certifications = [
+  {
+    title: "Microsoft Certified: GitHub Copilot",
+    shortName: "GitHub Copilot",
+    issuer: "Microsoft",
+    issueDate: "Dec 13, 2026",
+    expiryDate: "Dec 14, 2027",
+    credentialId: "F5BF18518083CAA",
+    certificationNumber: "50B3E4-53F8C7",
+    score: "Online verifiable",
+    badgeImage: copilotBadgeImage,
+    certificatePreviewImage: copilotCertImage,
+    credentialUrl: "https://learn.microsoft.com/api/credentials/share/en-us/YogendharBolisetti-7164/F5BF18518083CAA?sharingId=20E0F9020461AC31",
+    certificateFile: copilotCertFile,
+  },
   {
     title: "Google Cloud Certified - Associate Cloud Engineer",
     shortName: "GCP",

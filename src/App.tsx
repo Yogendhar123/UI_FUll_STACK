@@ -9,12 +9,16 @@ import { Projects } from './components/Projects';
 import { Certifications } from './components/Certifications';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
+import { useState } from 'react';
+import { SpaceLoader } from './components/SpaceLoader';
 
 function App() {
-  
+  const [isLoading, setIsLoading] = useState(true);
+
   return (
     <ThemeProvider>
-      <div className="min-h-screen bg-white dark:bg-dark transition-colors duration-300 pb-16 md:pb-0">
+       {isLoading && <SpaceLoader onComplete={() => setIsLoading(true)} />}
+      {/* <div className="min-h-screen bg-white dark:bg-dark transition-colors duration-300 pb-16 md:pb-0">
         <Header />
         <MobileNav />
         <main>
@@ -27,7 +31,7 @@ function App() {
           <Contact />
         </main>
         <Footer />
-      </div>
+      </div> */}
     </ThemeProvider>
   );
 }
