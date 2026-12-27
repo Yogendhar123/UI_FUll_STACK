@@ -55,7 +55,7 @@ export const About: React.FC = () => {
             About <span className="gradient-text">Me</span>
           </h2>
           <p className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-            A results-driven Full-Stack Developer with {getExperienceYears()} years of experience at TCS building scalable,
+            A results-driven Full-Stack Developer with {getExperienceYears()} of experience at TCS building scalable,
             high-performance applications using React, Angular, Node.js, Python, and modern cloud & AI technologies.
           </p>
         </motion.div>
@@ -96,7 +96,7 @@ export const About: React.FC = () => {
             Professional Summary
           </h3>
           <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-            A results-driven Full-Stack Developer with {getExperienceYears()} years of experience at TCS building scalable,
+            A results-driven Full-Stack Developer with {getExperienceYears()} of experience at TCS building scalable,
             high-performance applications using React, Angular, Node.js, Python, and modern cloud & AI technologies.
             My core expertise spans JavaScript, TypeScript, React, Angular, Express.js, MongoDB, and Azure — including
             MSAL authentication, RBAC, and API integrations. I have delivered impactful solutions across telecom,

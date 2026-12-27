@@ -465,8 +465,8 @@ const OrbitingIcons: React.FC = () => {
 
 const ProfileAvatar: React.FC = () => {
   const { theme } = useTheme();
-  const glowA = theme === 'dark' ? '255, 201, 40' : '141, 185, 240'; // primary accent
-  const glowB = theme === 'dark' ? '242, 244, 241' : '245, 182, 158'; // secondary accent
+  const glowA = theme === 'dark' ? '255, 201, 40' : '232, 119, 31'; // Kurama gold / Hokage orange
+  const glowB = theme === 'dark' ? '255, 153, 31' : '245, 184, 36'; // chakra orange / gold
 
   return (
     <motion.div

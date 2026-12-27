@@ -1,10 +1,22 @@
+/**
+ * Returns the completed tenure from the TCS joining date.
+ * Uses local date parts to avoid UTC parsing/time-zone off-by-one issues.
+ */
 export const getExperienceYears = (): string => {
-  const joinDate = new Date("2022-02-17");
+  const joinDate = new Date(2022, 1, 17); // 17 February 2022
   const now = new Date();
 
-  const months =
-    (now.getFullYear() - joinDate.getFullYear()) * 12 +
-    (now.getMonth() - joinDate.getMonth());
+  let years = now.getFullYear() - joinDate.getFullYear();
+  let months = now.getMonth() - joinDate.getMonth();
 
-  return (months / 12).toFixed(1);
+  // Count only fully completed months.
+  if (now.getDate() < joinDate.getDate()) {
+    months -= 1;
+  }
+  if (months < 0) {
+    years -= 1;
+    months += 12;
+  }
+
+  return `${years} years ${months} months`;
 };
